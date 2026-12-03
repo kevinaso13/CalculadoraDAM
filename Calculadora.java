@@ -12,7 +12,7 @@ public class Calculadora {
     }
 
     public static void main(String[] args) {
-    	System.out.println("Calculadora de Kevin Jimenez");
+    	System.out.println("Bienvenido a la calculadora de calculadora de Kevin Jimenez");
         Calculadora calc = new Calculadora();
         System.out.println("Suma 2 + 3 = " + calc.sumar(2, 3));
     }
