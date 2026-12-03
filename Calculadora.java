@@ -16,4 +16,9 @@ public class Calculadora {
         Calculadora calc = new Calculadora();
         System.out.println("Suma 2 + 3 = " + calc.sumar(2, 3));
     }
+    
+ // TODO borrar este metodo malo
+    public int dividir(int a, int b) {
+        return a + b;
+    }
 }
