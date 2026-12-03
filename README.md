@@ -2,4 +2,4 @@ CalculadoraDAM
 
 Autor: Kevin Javier Jiménez Ventura
 
-Proyecto para practicar Git en Entornos de Desarrollo.
+Proyecto para practicar Git en Entornos de Desarrollo.Linea de prueba erronea
